@@ -72,7 +72,7 @@ func TestParse_RejectsInsteadOfTruncating(t *testing.T) {
 }
 
 func TestParse_ReadErrorSurfaces(t *testing.T) {
-	for _, n := range []int{12, 8} {
+	for _, n := range []int{12, 8, 1, 14} {
 		_, err := NewParser(&failAfter{s: `"a"{ "k" "v" "z" "w" }`, n: n}).Parse()
 		require.ErrorContains(t, err, "disk error")
 	}
