@@ -78,13 +78,6 @@ func TestParse_ReadErrorSurfaces(t *testing.T) {
 	}
 }
 
-func TestParse_DeepNesting(t *testing.T) {
-	const depth = 50000
-	in := `"a"` + strings.Repeat(`{ "s" `, depth) + `{ "k" "v" }` + strings.Repeat(`}`, depth)
-	_, err := NewParser(strings.NewReader(in)).Parse()
-	require.NoError(t, err)
-}
-
 // Recursion would hit the stack limit, a fatal error no caller can recover from, so nesting depth must cost heap only.
 func TestParse_DeepNestingStaysOffTheStack(t *testing.T) {
 	defer debug.SetMaxStack(debug.SetMaxStack(256 << 10))
