@@ -6,8 +6,7 @@ beyond the standard library (testify is test-only).
 
 ## Gate
 
-`gate` is the command. Each override in `.gate.toml` is there because a runner
-cannot resolve that check from PATH.
+`gate` is the command.
 
 ## Shape
 
