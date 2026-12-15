@@ -6,6 +6,12 @@ Notable changes to `vdf`. The format follows
 
 ## [Unreleased]
 
+## [2.1.2] - 2026-12-14
+
+### Changed
+
+- Maintenance only: Go module and CI pin updates, test and doc fixes. No API or behaviour change.
+
 ## [2.1.1] - 2026-11-21
 
 ### Fixed
