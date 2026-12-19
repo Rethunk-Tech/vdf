@@ -266,7 +266,7 @@ func TestParser_Parse(t *testing.T) {
 						"buffer":    "0.1",
 						"throttle":  "0.5",
 						"heartbeat": "60.0",
-						"auth": map[string]any{ //nolint:gosec // the sample token is a public example from the Valve wiki
+						"auth": map[string]any{
 							"token": "CCWJu64ZV3JHDT8hZc",
 						},
 						"output": map[string]any{
